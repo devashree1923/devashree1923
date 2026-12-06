@@ -18,8 +18,6 @@ Here are some ideas to get you started:
 
 <h3 style="color:blue;" >About Me</h3>  
  <div>
- 👨🏻‍🎓 Sophomore at Vellore Institute of Technology, Chennai<br>
-  <small><em>Expected to Graduate in 2024</em></small>
 <br>🤖 Web & UI/UX Enthusiast
 <br>⚒️ Focusing on Contributing to Open Source and several projects💜
 <br>👨‍💻 Learning C++, Python, Java, React, Flutter and PHP
